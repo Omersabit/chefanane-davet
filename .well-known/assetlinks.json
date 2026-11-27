@@ -7,7 +7,9 @@
       "namespace": "android_app",
       "package_name": "com.chefanane.mobile",
       "sha256_cert_fingerprints": [
-        "61:07:71:8B:26:3B:96:5F:FF:6F:74:04:B7:DA:70:C0:2A:7B:A9:99:C1:2B:5A:71:B5:59:E5:38:81:C5:BD:B0"
+        "18:AA:44:70:67:3F:87:A1:A2:50:B1:FA:DB:B1:36:67:71:F9:DB:AD:2F:94:C1:28:5F:64:55:53:C1:12:70:B2",
+        "B8:1B:73:DF:88:08:4C:3A:7F:F6:15:A7:23:B1:1B:00:3F:CB:FE:AF:D4:D0:90:70:B5:F6:0A:12:42:C3:EA:4D",
+        "71:E1:E8:DC:72:3E:AD:60:A9:DB:AC:EE:55:28:C9:12:37:A9:44:68:AE:87:C7:2F:0B:08:0A:05:71:75:E5:08"
       ]
     }
   },
