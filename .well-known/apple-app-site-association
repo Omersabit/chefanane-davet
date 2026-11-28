@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["QD5XR3K479.com.chefanane.mobile.staging"],
+        "appIDs": ["QD5XR3K479.com.chefanane.mobile", "QD5XR3K479.com.chefanane.mobile.staging"],
         "components": [{ "/": "/katil*", "comment": "Aile daveti" }]
       }
     ]
